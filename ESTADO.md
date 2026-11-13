@@ -1,5 +1,5 @@
 # ESTADO.md — dashboard
-Última actualización: 2026-07-12
+Última actualización: 2026-09-24 (S1543). Aviso: CHANGELOG.md tiene entradas hasta 2026-11-05 (S1784/S1797: altas en PROYECTOS_DEF) que este ESTADO no detalla.
 
 ## Resumen
 Dashboard operativo del ecosistema ZYA · Node.js + Express + HTML/CSS/JS vanilla · dashboard.zyaeti.mx · puerto 4600 · PC local
