@@ -40,6 +40,7 @@ const PROYECTOS_DEF = [
   { nombre: 'casa-galindo-redes',  dir: 'C:/Proyectos/casa-galindo/redes', dominio: 'cartelera.zyaeti.mx',            puerto: 5489,  tipo: 'local',      stack: 'Node' },
   { nombre: 'focus-group',         dir: 'C:/Proyectos/focus-group',       dominio: 'focus.zyaeti.mx',                puerto: 5490,  tipo: 'local',      stack: 'Node+Express' },
   { nombre: 'zya-focusgroup',      dir: 'C:/Proyectos/zya-focusgroup',    dominio: 'focusgroup.zyaeti.mx',           puerto: 5491,  tipo: 'local',      stack: 'Node+Express+SQLite' },
+  { nombre: 'tienda-cosmeticos',   dir: 'C:/Proyectos/tienda-cosmeticos', dominio: 'entreamigas.zyaeti.mx',        puerto: 5494,  tipo: 'local',      stack: 'Node+HTML estático' },
   { nombre: 'anza-planner',       dir: 'C:/Proyectos/anza-planner',      dominio: 'anzaplanner.zyaeti.mx',          puerto: 3900,  tipo: 'local',      stack: 'Next.js' },
   { nombre: 'byrsa',              dir: 'C:/Proyectos/byrsa',             dominio: 'byrsa.zyaeti.mx',                puerto: 3001,  tipo: 'NAS',        stack: 'React+Express+SQLite' },
   { nombre: 'pricechecker',       dir: 'C:/Proyectos/pricechecker',      dominio: 'pricechecker.zyaeti.mx',         puerto: 3300,  tipo: 'local',      stack: 'Node+Express+PG' },

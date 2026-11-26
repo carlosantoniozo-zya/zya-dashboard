@@ -554,3 +554,9 @@ estándar de alta de proyecto (ESTANDARES-ZYA.md §15).
 
 ## 2026-10-23 (S1720) — alta checador-precios
 - server.js (PROYECTOS_DEF): alta de checador-precios.
+
+## 2026-11-26 — Alta de tienda-cosmeticos (S1878)
+- **Archivo:** server.js (una fila en el registro de proyectos).
+- **Motivo:** checklist de proyecto nuevo (ESTANDARES §15): «Entre Amigas by Zully», entreamigas.zyaeti.mx, puerto 5494.
+- **Impacto:** el monitor/dashboard listan el servicio; sin cambios de lógica. Reiniciado con pm2.
+
