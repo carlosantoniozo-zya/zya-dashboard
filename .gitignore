@@ -3,3 +3,7 @@ node_modules/
 .env
 tasks-state.json
 correo-buzones.json
+
+# Respaldos locales .bak-*: NUNCA a git (S1889). Si un .bak importa, documenta su ruta en ESTADO.md.
+*.bak-*
+*.bak
