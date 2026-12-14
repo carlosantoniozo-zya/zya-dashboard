@@ -5,6 +5,8 @@ const https = require('https');
 const { execSync } = require('child_process');
 
 const app = express();
+// ZYA-NOINDEX (T534, S2023): sitio interno; que ningún buscador lo indexe (además del Disallow en robots).
+app.use((req, res, next) => { res.setHeader("X-Robots-Tag", "noindex, nofollow"); next(); });
 // ZYA-ASEG-HEADERS (S1683): anti-clickjacking
 app.use((req, res, next) => { res.setHeader('X-Frame-Options', 'SAMEORIGIN'); next(); });
 

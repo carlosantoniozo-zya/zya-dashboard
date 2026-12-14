@@ -1,3 +1,9 @@
+## [2026-12-14] — chore(seo): cabecera X-Robots-Tag noindex (S2023, T534)
+- **Archivo:** servidor principal.
+- **Motivo:** sitio interno; el Disallow de robots no basta para que Google no lo indexe.
+- **Cambio:** `X-Robots-Tag: noindex, nofollow` en todas las respuestas.
+- **Impacto:** ninguno en el funcionamiento.
+
 ## [2026-11-05] — Dominio real de almacenes-galindo (S1797)
 **Archivos:** server.js (respaldo server.js.bak-20261105b). **Cambio:** dominio de almacenes-galindo de almacenes.zyaeti.mx a almacenesgalindo.com.mx (política §16). **Impacto:** solo metadatos; reiniciado. (código en el mismo commit)
 
