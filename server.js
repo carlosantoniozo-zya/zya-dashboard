@@ -315,7 +315,7 @@ app.get('/api/stats', (req, res) => {
   const totalArchivos = proyectos.reduce((s, p) => s + p.total_archivos, 0);
   const serviciosActivos = proyectos.filter(p => p.dominio !== null).length;
 
-  const hoy = new Date().toISOString().slice(0, 10);
+  const hoy = hoyLocal();
   res.json({
     resumen: {
       total_proyectos: proyectos.length,
@@ -467,12 +467,15 @@ app.put('/api/tareas/:id', requireKey, (req, res) => {
   res.json({ ok: true, titulo });
 });
 
+// T372 (S2023): «hoy» en hora de México; con toISOString() (UTC) después de las 18:00 contaba la fecha de mañana.
+const hoyLocal = () => new Date().toLocaleDateString('en-CA', { timeZone: 'America/Mexico_City' });
+
 // ── Sesiones de hoy (parsea conversaciones.md) ──────────────────────────────
 function parseSesionesHoy() {
   const convPath = 'C:/Proyectos/deseimp/conversaciones.md';
   if (!fs.existsSync(convPath)) return [];
   const content = fs.readFileSync(convPath, 'utf8');
-  const hoy = new Date().toISOString().slice(0, 10);
+  const hoy = hoyLocal();
 
   const sesiones = [];
   let actual = null;
@@ -497,7 +500,7 @@ function parseSesionesHoy() {
 }
 
 app.get('/api/sesiones-hoy', (req, res) => {
-  res.json({ sesiones: parseSesionesHoy(), fecha: new Date().toISOString().slice(0, 10) });
+  res.json({ sesiones: parseSesionesHoy(), fecha: hoyLocal() });
 });
 
 // ── Documentación viva (auto-discovery) ──────────────────────────────────────

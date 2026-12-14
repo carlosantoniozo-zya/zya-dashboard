@@ -1,3 +1,9 @@
+## [2026-12-14] — fix: «Sesiones de hoy» con la fecha de México, no UTC (T372)
+**Archivo:** `server.js`
+**Motivo:** «hoy» se calculaba con `new Date().toISOString()` (UTC): después de las 18:00 hora local el panel contaba la fecha de mañana y «Sesiones de hoy» quedaba en 0. Pendiente marcado por el triage S1975 como resoluble por Claude Code; Kiki aprobó avanzar.
+**Cambio:** función `hoyLocal()` (zona `America/Mexico_City`) en las 3 fechas del día (resumen, sesiones de hoy y su respuesta). Los `timestamp`/`cuando` siguen en ISO.
+**Impacto:** solo la fecha mostrada y el filtro de sesiones. Reinicio con `pedir-reinicio.ps1 dashboard`; `/api/sesiones-hoy` devuelve las sesiones del 14-dic. Los «pendientes de mayo» vienen de `deseimp/pendientes.md`; qué fuente usar queda por decidir (no se tocó).
+
 ## [2026-12-14] — chore(seo): cabecera X-Robots-Tag noindex (S2023, T534)
 - **Archivo:** servidor principal.
 - **Motivo:** sitio interno; el Disallow de robots no basta para que Google no lo indexe.
